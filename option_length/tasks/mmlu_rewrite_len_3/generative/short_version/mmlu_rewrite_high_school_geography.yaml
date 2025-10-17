@@ -1,0 +1,6 @@
+include: _mmlu_rewrite_short_generative_template_yaml
+tag: mmlu_rewrite_v3_short_generative_social_sciences
+task: mmlu_rewrite_v3_short_generative_high_school_geography
+task_alias: high school geography
+dataset_name: high_school_geography_short
+description: "The following are multiple choice questions (with answers) about high_school_geography.\n"

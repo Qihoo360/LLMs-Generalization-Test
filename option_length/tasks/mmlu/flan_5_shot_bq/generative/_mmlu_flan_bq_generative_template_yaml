@@ -1,0 +1,33 @@
+# dataset_path: hails/mmlu_no_train # a copy of `cais/mmlu` with no auxiliary_train split
+dataset_path: ./datasets/mmlu_collection/bq2 # a copy of `cais/mmlu` with no auxiliary_train split
+test_split: test
+fewshot_split: dev
+fewshot_config:
+  sampler: first_n
+num_fewshot: 5
+output_type: generate_until
+doc_to_text: "Q: {{question.strip()}}\nA: {{answer}}\nThe answer is"
+doc_to_target: "{{['false', 'true'][status]}}"
+filter_list:
+  - name: "flexible-extract"
+    filter:
+      - function: remove_whitespace
+      - function: regex
+        group_select: 0
+        regex_pattern: "(true|false)"
+      - function: "take_first"
+generation_kwargs:
+  do_sample: false
+  until:
+    - "</s>"
+    - "Q:"
+    - "<|im_end|>"
+    - "\n"
+metric_list:
+  - metric: exact_match
+    aggregation: mean
+    higher_is_better: true
+metadata:
+  version: 1.0
+dataset_kwargs:
+  trust_remote_code: true

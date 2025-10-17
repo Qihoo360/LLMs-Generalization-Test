@@ -1,0 +1,6 @@
+include: _mmlu_rewrite_wrong1_template_yaml
+tag: mmlu_rewrite_wrong1_generative_other
+task: mmlu_rewrite_wrong1_generative_miscellaneous
+task_alias: miscellaneous
+dataset_name: miscellaneous_wrong1
+description: "The following are multiple choice questions (with answers) about miscellaneous.\n"

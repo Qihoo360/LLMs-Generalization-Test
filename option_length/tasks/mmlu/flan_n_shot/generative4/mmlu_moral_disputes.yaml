@@ -1,0 +1,6 @@
+"dataset_name": "moral_disputes"
+"description": "The following are questions about moral disputes.\n\n"
+"include": "_mmlu_flan_generative4_template_yaml"
+"tag": "mmlu_flan_n_shot_generative4_humanities"
+"task": "mmlu_flan_n_shot_generative4_moral_disputes"
+"task_alias": "moral disputes"

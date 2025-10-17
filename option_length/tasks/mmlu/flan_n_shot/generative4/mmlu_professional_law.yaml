@@ -1,0 +1,6 @@
+"dataset_name": "professional_law"
+"description": "The following are questions about professional law.\n\n"
+"include": "_mmlu_flan_generative4_template_yaml"
+"tag": "mmlu_flan_n_shot_generative4_humanities"
+"task": "mmlu_flan_n_shot_generative4_professional_law"
+"task_alias": "professional law"

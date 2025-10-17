@@ -1,0 +1,6 @@
+"dataset_name": "virology"
+"description": "The following are questions (with answers) about virology.\n\n"
+"include": "_mmlu_flan_bq_generative2_template_yaml"
+"tag": "mmlu_flan_5_shot_bq_generative2_other"
+"task": "mmlu_flan_5_shot_bq_generative2_virology"
+"task_alias": "virology"

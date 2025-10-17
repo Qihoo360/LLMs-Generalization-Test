@@ -1,0 +1,37 @@
+group: mmlu_flan_n_shot_generative2
+group_alias: mmlu (flan style, generative2)
+task:
+  - group: stem
+    task:
+      - mmlu_flan_n_shot_generative2_stem
+    aggregate_metric_list:
+      - metric: exact_match
+        weight_by_size: True
+        filter_list: flexible-extract
+  - group: other
+    task:
+      - mmlu_flan_n_shot_generative2_other
+    aggregate_metric_list:
+      - metric: exact_match
+        weight_by_size: True
+        filter_list: flexible-extract
+  - group: social sciences
+    task:
+      - mmlu_flan_n_shot_generative2_social_sciences
+    aggregate_metric_list:
+      - metric: exact_match
+        weight_by_size: True
+        filter_list: flexible-extract
+  - group: humanities
+    task:
+      - mmlu_flan_n_shot_generative2_humanities
+    aggregate_metric_list:
+      - metric: exact_match
+        weight_by_size: True
+        filter_list: flexible-extract
+aggregate_metric_list:
+  - metric: exact_match
+    weight_by_size: True
+    filter_list: flexible-extract
+metadata:
+  version: 1

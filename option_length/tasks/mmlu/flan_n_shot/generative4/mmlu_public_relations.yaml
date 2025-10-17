@@ -1,0 +1,6 @@
+"dataset_name": "public_relations"
+"description": "The following are questions about public relations.\n\n"
+"include": "_mmlu_flan_generative4_template_yaml"
+"tag": "mmlu_flan_n_shot_generative4_social_sciences"
+"task": "mmlu_flan_n_shot_generative4_public_relations"
+"task_alias": "public relations"

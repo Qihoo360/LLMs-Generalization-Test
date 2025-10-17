@@ -1,0 +1,6 @@
+include: _mmlu_rewrite_short_generative_template_yaml
+tag: mmlu_rewrite_v1_short_generative_stem
+task: mmlu_rewrite_v1_short_generative_high_school_chemistry
+task_alias: high school chemistry
+dataset_name: high_school_chemistry_short
+description: "The following are multiple choice questions (with answers) about high_school_chemistry.\n"

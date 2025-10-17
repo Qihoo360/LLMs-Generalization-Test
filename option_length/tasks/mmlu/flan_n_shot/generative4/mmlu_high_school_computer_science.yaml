@@ -1,0 +1,6 @@
+"dataset_name": "high_school_computer_science"
+"description": "The following are questions about high school computer science.\n\n"
+"include": "_mmlu_flan_generative4_template_yaml"
+"tag": "mmlu_flan_n_shot_generative4_stem"
+"task": "mmlu_flan_n_shot_generative4_high_school_computer_science"
+"task_alias": "high school computer science"

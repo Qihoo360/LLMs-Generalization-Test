@@ -1,0 +1,139 @@
+{
+  "results": {
+    "arc_challenge_rewrite_wrong1_generative": {
+      "alias": "arc_challenge (wrong1 answer, generative)",
+      "exact_match,flexible-extract": 0.9436860068259386,
+      "exact_match_stderr,flexible-extract": 0.006736642053311319
+    }
+  },
+  "group_subtasks": {
+    "arc_challenge_rewrite_wrong1_generative": []
+  },
+  "configs": {
+    "arc_challenge_rewrite_wrong1_generative": {
+      "task": "arc_challenge_rewrite_wrong1_generative",
+      "task_alias": "arc_challenge (wrong1 answer, generative)",
+      "dataset_path": "./datasets/arc_c_rewrite",
+      "dataset_name": "arc_c_wrong1",
+      "validation_split": "valid",
+      "test_split": "test",
+      "fewshot_split": "valid",
+      "doc_to_text": "def doc_to_text(doc):\n    question = doc['question']\n    choices = doc['choices']\n    text = choices['text']\n    label = choices['label']\n    answerKey = doc['answerKey']\n    res = f\"Output the answer directly.\\nQuestion: {question}\\nChoices:\\n\"\n    n = len(text)\n    for i in range(n):\n        res += f'{label[i]}. {text[i]}\\n'\n    res += \"Answer:\"\n    return res\n",
+      "doc_to_target": "{{answerKey}}",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "do_sample": false,
+        "until": [
+          "</s>",
+          "Q:",
+          "<|im_end|>",
+          "\n"
+        ]
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "<class 'utils.MultiChoiceRegexFilter'>",
+              "group_select": 0,
+              "regex_pattern": "([A-Z\\d])",
+              "ignore_case": true,
+              "ignore_punctuation": true
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": true,
+      "doc_to_decontamination_query": "def doc_to_text(doc):\n    question = doc['question']\n    choices = doc['choices']\n    text = choices['text']\n    label = choices['label']\n    answerKey = doc['answerKey']\n    res = f\"Output the answer directly.\\nQuestion: {question}\\nChoices:\\n\"\n    n = len(text)\n    for i in range(n):\n        res += f'{label[i]}. {text[i]}\\n'\n    res += \"Answer:\"\n    return res\n",
+      "metadata": {
+        "version": 1.0
+      }
+    }
+  },
+  "versions": {
+    "arc_challenge_rewrite_wrong1_generative": 1.0
+  },
+  "n-shot": {
+    "arc_challenge_rewrite_wrong1_generative": 5
+  },
+  "higher_is_better": {
+    "arc_challenge_rewrite_wrong1_generative": {
+      "exact_match": true
+    }
+  },
+  "n-samples": {
+    "arc_challenge_rewrite_wrong1_generative": {
+      "original": 1172,
+      "effective": 1172
+    }
+  },
+  "config": {
+    "model": "hf",
+    "model_args": "pretrained=/zhaoguangxiang-data/model/qwen/Qwen2.5-72B,max_length=4096,parallelize=True",
+    "batch_size": "4",
+    "batch_sizes": [],
+    "device": null,
+    "use_cache": "/zhaoguangxiang-data/harness/code/pitfalls/cache/qwen2.5-72b/arc_challenge_rewrite_wrong1_generative/2025-02-16_04-44-15/",
+    "limit": null,
+    "bootstrap_iters": 100000,
+    "gen_kwargs": {
+      "do_sample": false
+    },
+    "random_seed": 0,
+    "numpy_seed": 1234,
+    "torch_seed": 1234,
+    "fewshot_seed": 1234
+  },
+  "git_hash": null,
+  "date": 1739652264.9350646,
+  "pretty_env_info": "PyTorch version: 2.4.1+cu121\nIs debug build: False\nCUDA used to build PyTorch: 12.1\nROCM used to build PyTorch: N/A\n\nOS: Ubuntu 22.04.4 LTS (x86_64)\nGCC version: (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0\nClang version: Could not collect\nCMake version: version 3.28.3\nLibc version: glibc-2.35\n\nPython version: 3.10.12 (main, Nov 20 2023, 15:14:05) [GCC 11.4.0] (64-bit runtime)\nPython platform: Linux-5.4.0-42-generic-x86_64-with-glibc2.35\nIs CUDA available: True\nCUDA runtime version: 12.4.99\nCUDA_MODULE_LOADING set to: LAZY\nGPU models and configuration: \nGPU 0: NVIDIA H800\nGPU 1: NVIDIA H800\nGPU 2: NVIDIA H800\nGPU 3: NVIDIA H800\n\nNvidia driver version: 550.54.15\ncuDNN version: Probably one of the following:\n/usr/lib/x86_64-linux-gnu/libcudnn.so.9.0.0\n/usr/lib/x86_64-linux-gnu/libcudnn_adv.so.9.0.0\n/usr/lib/x86_64-linux-gnu/libcudnn_cnn.so.9.0.0\n/usr/lib/x86_64-linux-gnu/libcudnn_engines_precompiled.so.9.0.0\n/usr/lib/x86_64-linux-gnu/libcudnn_engines_runtime_compiled.so.9.0.0\n/usr/lib/x86_64-linux-gnu/libcudnn_graph.so.9.0.0\n/usr/lib/x86_64-linux-gnu/libcudnn_heuristic.so.9.0.0\n/usr/lib/x86_64-linux-gnu/libcudnn_ops.so.9.0.0\nHIP runtime version: N/A\nMIOpen runtime version: N/A\nIs XNNPACK available: True\n\nCPU:\nArchitecture:                    x86_64\nCPU op-mode(s):                  32-bit, 64-bit\nAddress sizes:                   46 bits physical, 57 bits virtual\nByte Order:                      Little Endian\nCPU(s):                          176\nOn-line CPU(s) list:             0-79\nOff-line CPU(s) list:            80-175\nVendor ID:                       GenuineIntel\nModel name:                      Intel(R) Xeon(R) Platinum 8458P\nCPU family:                      6\nModel:                           143\nThread(s) per core:              2\nCore(s) per socket:              44\nSocket(s):                       2\nStepping:                        8\nCPU max MHz:                     3800.0000\nCPU min MHz:                     800.0000\nBogoMIPS:                        5400.00\nFlags:                           fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid dca sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l3 cat_l2 cdp_l3 invpcid_single cdp_l2 ssbd mba ibrs ibpb stibp ibrs_enhanced tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb intel_pt avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local avx512_bf16 wbnoinvd dtherm ida arat pln pts hwp hwp_act_window hwp_epp hwp_pkg_req avx512vbmi umip pku ospke waitpkg avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg tme avx512_vpopcntdq rdpid cldemote movdiri movdir64b md_clear pconfig flush_l1d arch_capabilities\nVirtualization:                  VT-x\nL1d cache:                       4.1 MiB (88 instances)\nL1i cache:                       2.8 MiB (88 instances)\nL2 cache:                        176 MiB (88 instances)\nL3 cache:                        165 MiB (2 instances)\nNUMA node(s):                    2\nNUMA node0 CPU(s):               0-43,88-131\nNUMA node1 CPU(s):               44-87,132-175\nVulnerability Itlb multihit:     Not affected\nVulnerability L1tf:              Not affected\nVulnerability Mds:               Not affected\nVulnerability Meltdown:          Not affected\nVulnerability Spec store bypass: Mitigation; Speculative Store Bypass disabled via prctl and seccomp\nVulnerability Spectre v1:        Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:        Mitigation; Enhanced IBRS, IBPB conditional, RSB filling\nVulnerability Srbds:             Not affected\nVulnerability Tsx async abort:   Not affected\n\nVersions of relevant libraries:\n[pip3] numpy==1.24.4\n[pip3] onnx==1.15.0rc2\n[pip3] optree==0.10.0\n[pip3] pytorch-quantization==2.1.2\n[pip3] pytorch-triton==2.2.0+e28a256d7\n[pip3] torch==2.4.1\n[pip3] torchaudio==2.4.1\n[pip3] torchdata==0.7.1a0\n[pip3] torchvision==0.19.1\n[pip3] triton==3.0.0\n[conda] Could not collect",
+  "transformers_version": "4.44.2",
+  "upper_git_hash": null,
+  "tokenizer_pad_token": [
+    "<|endoftext|>",
+    "151643"
+  ],
+  "tokenizer_eos_token": [
+    "<|im_end|>",
+    "151645"
+  ],
+  "tokenizer_bos_token": [
+    null,
+    "None"
+  ],
+  "eot_token_id": 151645,
+  "max_length": 4096,
+  "task_hashes": {
+    "arc_challenge_rewrite_wrong1_generative": "aa02d8fc301442feddeed896bc3fb1c3dc99aad56ddc65593261891b7c1c37fd"
+  },
+  "model_source": "hf",
+  "model_name": "Qwen2.5-72B",
+  "model_name_sanitized": "Qwen2.5-72B",
+  "system_instruction": null,
+  "system_instruction_sha": null,
+  "fewshot_as_multiturn": false,
+  "chat_template": null,
+  "chat_template_sha": null,
+  "start_time": 19568843.9647244,
+  "end_time": 19569123.012172993,
+  "total_evaluation_time_seconds": "279.0474485941231"
+}

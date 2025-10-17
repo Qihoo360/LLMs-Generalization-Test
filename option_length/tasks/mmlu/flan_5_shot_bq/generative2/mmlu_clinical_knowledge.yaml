@@ -1,0 +1,7 @@
+"dataset_name": "clinical_knowledge"
+"description": "The following are questions (with answers) about clinical knowledge.\n\
+  \n"
+"include": "_mmlu_flan_bq_generative2_template_yaml"
+"tag": "mmlu_flan_5_shot_bq_generative2_other"
+"task": "mmlu_flan_5_shot_bq_generative2_clinical_knowledge"
+"task_alias": "clinical knowledge"

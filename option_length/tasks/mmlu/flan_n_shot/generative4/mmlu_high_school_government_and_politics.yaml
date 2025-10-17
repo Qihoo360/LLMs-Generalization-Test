@@ -1,0 +1,7 @@
+"dataset_name": "high_school_government_and_politics"
+"description": "The following are questions about high school government and politics.\n\
+  \n"
+"include": "_mmlu_flan_generative4_template_yaml"
+"tag": "mmlu_flan_n_shot_generative4_social_sciences"
+"task": "mmlu_flan_n_shot_generative4_high_school_government_and_politics"
+"task_alias": "high school government and politics"

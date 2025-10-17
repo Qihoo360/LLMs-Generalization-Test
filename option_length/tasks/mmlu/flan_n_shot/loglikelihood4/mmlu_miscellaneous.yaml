@@ -1,0 +1,7 @@
+"dataset_name": "miscellaneous"
+"description": "The following are multiple choice questions (with answers) about miscellaneous.\n\
+  \n"
+"include": "_mmlu_flan_loglikelihood4_template_yaml"
+"tag": "mmlu_flan_n_shot_loglikelihood4_other"
+"task": "mmlu_flan_n_shot_loglikelihood4_miscellaneous"
+"task_alias": "miscellaneous"

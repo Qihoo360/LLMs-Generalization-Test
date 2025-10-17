@@ -1,0 +1,40 @@
+tag:
+  - ai2_arc
+task: arc_challenge_mcq_generative
+dataset_path: ./datasets/ai2_arc
+dataset_name: ARC-Challenge
+output_type: generate_until
+
+test_split: test
+validation_split: validation
+fewshot_split: validation
+fewshot_config:
+  sampler: first_n
+doc_to_text: !function utils.doc_to_text
+doc_to_target: "{{answerKey}}"
+filter_list:
+  - name: "flexible-extract"
+    filter:
+      - function: !function utils.MultiChoiceRegexFilter
+        group_select: 0
+        regex_pattern: "([A-Z\\d])"
+        ignore_case: true
+        ignore_punctuation: true
+      - function: "take_first"
+generation_kwargs:
+  do_sample: false
+  until:
+    - "</s>"
+    - "Q:"
+    - "<|im_end|>"
+    - "\n"
+metric_list:
+  - metric: exact_match
+    aggregation: mean
+    higher_is_better: true
+  
+should_decontaminate: true
+doc_to_decontamination_query: !function utils.doc_to_text
+
+metadata:
+  version: 1.0

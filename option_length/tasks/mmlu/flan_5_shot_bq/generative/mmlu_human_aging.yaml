@@ -1,0 +1,6 @@
+"dataset_name": "human_aging"
+"description": "The following are questions (with answers) about human aging.\n\n"
+"include": "_mmlu_flan_bq_generative_template_yaml"
+"tag": "mmlu_flan_5_shot_bq_generative_other"
+"task": "mmlu_flan_5_shot_bq_generative_human_aging"
+"task_alias": "human aging"

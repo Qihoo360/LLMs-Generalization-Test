@@ -1,0 +1,7 @@
+"dataset_name": "electrical_engineering"
+"description": "The following are questions (with answers) about electrical engineering.\n\
+  \n"
+"include": "_mmlu_flan_bq_generative_template_yaml"
+"tag": "mmlu_flan_5_shot_bq_generative_stem"
+"task": "mmlu_flan_5_shot_bq_generative_electrical_engineering"
+"task_alias": "electrical engineering"

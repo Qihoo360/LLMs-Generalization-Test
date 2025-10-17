@@ -1,0 +1,6 @@
+"dataset_name": "high_school_us_history"
+"description": "The following are questions about high school us history.\n\n"
+"include": "_mmlu_flan_generative4_template_yaml"
+"tag": "mmlu_flan_n_shot_generative4_humanities"
+"task": "mmlu_flan_n_shot_generative4_high_school_us_history"
+"task_alias": "high school us history"

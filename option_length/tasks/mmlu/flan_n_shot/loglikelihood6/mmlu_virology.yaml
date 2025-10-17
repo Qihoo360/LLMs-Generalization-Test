@@ -1,0 +1,7 @@
+"dataset_name": "virology"
+"description": "The following are multiple choice questions (with answers) about virology.\n\
+  \n"
+"include": "_mmlu_flan_loglikelihood6_template_yaml"
+"tag": "mmlu_flan_n_shot_loglikelihood6_other"
+"task": "mmlu_flan_n_shot_loglikelihood6_virology"
+"task_alias": "virology"

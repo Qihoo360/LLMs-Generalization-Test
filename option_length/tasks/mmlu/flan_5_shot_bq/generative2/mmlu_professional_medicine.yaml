@@ -1,0 +1,7 @@
+"dataset_name": "professional_medicine"
+"description": "The following are questions (with answers) about professional medicine.\n\
+  \n"
+"include": "_mmlu_flan_bq_generative2_template_yaml"
+"tag": "mmlu_flan_5_shot_bq_generative2_other"
+"task": "mmlu_flan_5_shot_bq_generative2_professional_medicine"
+"task_alias": "professional medicine"

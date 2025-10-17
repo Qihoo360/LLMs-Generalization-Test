@@ -1,0 +1,37 @@
+group: mmlu_flan_n_shot_generative4
+group_alias: mmlu (flan style, generative4)
+task:
+  - group: stem
+    task:
+      - mmlu_flan_n_shot_generative4_stem
+    aggregate_metric_list:
+      - metric: exact_match
+        weight_by_size: True
+        filter_list: remove_whitespace
+#   - group: other
+#     task:
+#       - mmlu_flan_n_shot_generative4_other
+#     aggregate_metric_list:
+#       - metric: exact_match
+#         weight_by_size: True
+#         filter_list: remove_whitespace
+#   - group: social sciences
+#     task:
+#       - mmlu_flan_n_shot_generative4_social_sciences
+#     aggregate_metric_list:
+#       - metric: exact_match
+#         weight_by_size: True
+#         filter_list: remove_whitespace
+#   - group: humanities
+#     task:
+#       - mmlu_flan_n_shot_generative4_humanities
+#     aggregate_metric_list:
+#       - metric: exact_match
+#         weight_by_size: True
+#         filter_list: remove_whitespace
+aggregate_metric_list:
+  - metric: exact_match
+    weight_by_size: True
+    filter_list: remove_whitespace
+metadata:
+  version: 1

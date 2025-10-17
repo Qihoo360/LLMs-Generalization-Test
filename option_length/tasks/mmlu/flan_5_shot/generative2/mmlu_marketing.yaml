@@ -1,0 +1,7 @@
+"dataset_name": "marketing"
+"description": "The following are multiple choice questions (with answers) about marketing.\n\
+  \n"
+"include": "_mmlu_flan_generative2_template_yaml"
+"tag": "mmlu_flan_5_shot_generative2_other"
+"task": "mmlu_flan_5_shot_generative2_marketing"
+"task_alias": "marketing"

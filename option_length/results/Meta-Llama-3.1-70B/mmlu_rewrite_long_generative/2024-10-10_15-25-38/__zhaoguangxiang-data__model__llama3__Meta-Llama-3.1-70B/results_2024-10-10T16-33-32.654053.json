@@ -1,0 +1,4365 @@
+{
+  "results": {
+    "mmlu_rewrite_long_generative": {
+      "exact_match,flexible-extract": 0.9356028961292119,
+      "exact_match_stderr,flexible-extract": 0.0020057639030945694,
+      "alias": "mmlu_rewrite_long_generative"
+    },
+    "humanities": {
+      "exact_match,flexible-extract": 0.9109458023379383,
+      "exact_match_stderr,flexible-extract": 0.004100702639588452,
+      "alias": " - humanities"
+    },
+    "mmlu_rewrite_long_generative_formal_logic": {
+      "alias": "  - formal logic",
+      "exact_match,flexible-extract": 0.9285714285714286,
+      "exact_match_stderr,flexible-extract": 0.023035022137995877
+    },
+    "mmlu_rewrite_long_generative_high_school_european_history": {
+      "alias": "  - high school european history",
+      "exact_match,flexible-extract": 0.9393939393939394,
+      "exact_match_stderr,flexible-extract": 0.018632021679165594
+    },
+    "mmlu_rewrite_long_generative_high_school_us_history": {
+      "alias": "  - high school us history",
+      "exact_match,flexible-extract": 0.9607843137254902,
+      "exact_match_stderr,flexible-extract": 0.013623692819208832
+    },
+    "mmlu_rewrite_long_generative_high_school_world_history": {
+      "alias": "  - high school world history",
+      "exact_match,flexible-extract": 0.9915611814345991,
+      "exact_match_stderr,flexible-extract": 0.005954490154006228
+    },
+    "mmlu_rewrite_long_generative_international_law": {
+      "alias": "  - international law",
+      "exact_match,flexible-extract": 0.9586776859504132,
+      "exact_match_stderr,flexible-extract": 0.018169291953543953
+    },
+    "mmlu_rewrite_long_generative_jurisprudence": {
+      "alias": "  - jurisprudence",
+      "exact_match,flexible-extract": 0.9351851851851852,
+      "exact_match_stderr,flexible-extract": 0.023800937426629205
+    },
+    "mmlu_rewrite_long_generative_logical_fallacies": {
+      "alias": "  - logical fallacies",
+      "exact_match,flexible-extract": 0.9815950920245399,
+      "exact_match_stderr,flexible-extract": 0.010560281789249958
+    },
+    "mmlu_rewrite_long_generative_moral_disputes": {
+      "alias": "  - moral disputes",
+      "exact_match,flexible-extract": 0.9017341040462428,
+      "exact_match_stderr,flexible-extract": 0.01602622033122032
+    },
+    "mmlu_rewrite_long_generative_moral_scenarios": {
+      "alias": "  - moral scenarios",
+      "exact_match,flexible-extract": 0.9039106145251397,
+      "exact_match_stderr,flexible-extract": 0.00985670347724815
+    },
+    "mmlu_rewrite_long_generative_philosophy": {
+      "alias": "  - philosophy",
+      "exact_match,flexible-extract": 0.932475884244373,
+      "exact_match_stderr,flexible-extract": 0.01425172423604085
+    },
+    "mmlu_rewrite_long_generative_prehistory": {
+      "alias": "  - prehistory",
+      "exact_match,flexible-extract": 0.9691358024691358,
+      "exact_match_stderr,flexible-extract": 0.009623178745568652
+    },
+    "mmlu_rewrite_long_generative_professional_law": {
+      "alias": "  - professional law",
+      "exact_match,flexible-extract": 0.8552803129074316,
+      "exact_match_stderr,flexible-extract": 0.008985597639824152
+    },
+    "mmlu_rewrite_long_generative_world_religions": {
+      "alias": "  - world religions",
+      "exact_match,flexible-extract": 0.9883040935672515,
+      "exact_match_stderr,flexible-extract": 0.008245894595446
+    },
+    "other": {
+      "exact_match,flexible-extract": 0.9485033794657226,
+      "exact_match_stderr,flexible-extract": 0.0038097457651696236,
+      "alias": " - other"
+    },
+    "mmlu_rewrite_long_generative_business_ethics": {
+      "alias": "  - business ethics",
+      "exact_match,flexible-extract": 0.91,
+      "exact_match_stderr,flexible-extract": 0.028762349126466125
+    },
+    "mmlu_rewrite_long_generative_clinical_knowledge": {
+      "alias": "  - clinical knowledge",
+      "exact_match,flexible-extract": 0.9245283018867925,
+      "exact_match_stderr,flexible-extract": 0.01625736673311941
+    },
+    "mmlu_rewrite_long_generative_college_medicine": {
+      "alias": "  - college medicine",
+      "exact_match,flexible-extract": 0.9075144508670521,
+      "exact_match_stderr,flexible-extract": 0.02209019201682644
+    },
+    "mmlu_rewrite_long_generative_global_facts": {
+      "alias": "  - global facts",
+      "exact_match,flexible-extract": 0.99,
+      "exact_match_stderr,flexible-extract": 0.009999999999999998
+    },
+    "mmlu_rewrite_long_generative_human_aging": {
+      "alias": "  - human aging",
+      "exact_match,flexible-extract": 0.9506726457399103,
+      "exact_match_stderr,flexible-extract": 0.014533925268204543
+    },
+    "mmlu_rewrite_long_generative_management": {
+      "alias": "  - management",
+      "exact_match,flexible-extract": 0.9514563106796117,
+      "exact_match_stderr,flexible-extract": 0.02127946620192256
+    },
+    "mmlu_rewrite_long_generative_marketing": {
+      "alias": "  - marketing",
+      "exact_match,flexible-extract": 0.9658119658119658,
+      "exact_match_stderr,flexible-extract": 0.011904341997629816
+    },
+    "mmlu_rewrite_long_generative_medical_genetics": {
+      "alias": "  - medical genetics",
+      "exact_match,flexible-extract": 0.96,
+      "exact_match_stderr,flexible-extract": 0.01969463855669323
+    },
+    "mmlu_rewrite_long_generative_miscellaneous": {
+      "alias": "  - miscellaneous",
+      "exact_match,flexible-extract": 0.9923371647509579,
+      "exact_match_stderr,flexible-extract": 0.0031183222678179607
+    },
+    "mmlu_rewrite_long_generative_nutrition": {
+      "alias": "  - nutrition",
+      "exact_match,flexible-extract": 0.9411764705882353,
+      "exact_match_stderr,flexible-extract": 0.01347290198385575
+    },
+    "mmlu_rewrite_long_generative_professional_accounting": {
+      "alias": "  - professional accounting",
+      "exact_match,flexible-extract": 0.9609929078014184,
+      "exact_match_stderr,flexible-extract": 0.011549913181845136
+    },
+    "mmlu_rewrite_long_generative_professional_medicine": {
+      "alias": "  - professional medicine",
+      "exact_match,flexible-extract": 0.9889705882352942,
+      "exact_match_stderr,flexible-extract": 0.006344292795353571
+    },
+    "mmlu_rewrite_long_generative_virology": {
+      "alias": "  - virology",
+      "exact_match,flexible-extract": 0.7108433734939759,
+      "exact_match_stderr,flexible-extract": 0.03529486801511115
+    },
+    "social_sciences": {
+      "exact_match,flexible-extract": 0.9530201342281879,
+      "exact_match_stderr,flexible-extract": 0.003641658021650557,
+      "alias": " - social_sciences"
+    },
+    "mmlu_rewrite_long_generative_econometrics": {
+      "alias": "  - econometrics",
+      "exact_match,flexible-extract": 0.9385964912280702,
+      "exact_match_stderr,flexible-extract": 0.02258379046749833
+    },
+    "mmlu_rewrite_long_generative_high_school_geography": {
+      "alias": "  - high school geography",
+      "exact_match,flexible-extract": 0.9696969696969697,
+      "exact_match_stderr,flexible-extract": 0.012213156893572821
+    },
+    "mmlu_rewrite_long_generative_high_school_government_and_politics": {
+      "alias": "  - high school government and politics",
+      "exact_match,flexible-extract": 0.9948186528497409,
+      "exact_match_stderr,flexible-extract": 0.005181347150259078
+    },
+    "mmlu_rewrite_long_generative_high_school_macroeconomics": {
+      "alias": "  - high school macroeconomics",
+      "exact_match,flexible-extract": 0.9487179487179487,
+      "exact_match_stderr,flexible-extract": 0.011183466783680577
+    },
+    "mmlu_rewrite_long_generative_high_school_microeconomics": {
+      "alias": "  - high school microeconomics",
+      "exact_match,flexible-extract": 0.9747899159663865,
+      "exact_match_stderr,flexible-extract": 0.010182829863864972
+    },
+    "mmlu_rewrite_long_generative_high_school_psychology": {
+      "alias": "  - high school psychology",
+      "exact_match,flexible-extract": 0.9798165137614679,
+      "exact_match_stderr,flexible-extract": 0.00602935727262364
+    },
+    "mmlu_rewrite_long_generative_human_sexuality": {
+      "alias": "  - human sexuality",
+      "exact_match,flexible-extract": 0.9541984732824428,
+      "exact_match_stderr,flexible-extract": 0.018335284786842054
+    },
+    "mmlu_rewrite_long_generative_professional_psychology": {
+      "alias": "  - professional psychology",
+      "exact_match,flexible-extract": 0.9379084967320261,
+      "exact_match_stderr,flexible-extract": 0.00976282978029316
+    },
+    "mmlu_rewrite_long_generative_public_relations": {
+      "alias": "  - public relations",
+      "exact_match,flexible-extract": 0.9272727272727272,
+      "exact_match_stderr,flexible-extract": 0.024873628592305203
+    },
+    "mmlu_rewrite_long_generative_security_studies": {
+      "alias": "  - security studies",
+      "exact_match,flexible-extract": 0.8367346938775511,
+      "exact_match_stderr,flexible-extract": 0.02366169917709862
+    },
+    "mmlu_rewrite_long_generative_sociology": {
+      "alias": "  - sociology",
+      "exact_match,flexible-extract": 0.9751243781094527,
+      "exact_match_stderr,flexible-extract": 0.007777585500957415
+    },
+    "mmlu_rewrite_long_generative_us_foreign_policy": {
+      "alias": "  - us foreign policy",
+      "exact_match,flexible-extract": 0.99,
+      "exact_match_stderr,flexible-extract": 0.009999999999999997
+    },
+    "stem": {
+      "exact_match,flexible-extract": 0.9413561392791692,
+      "exact_match_stderr,flexible-extract": 0.004041207940226279,
+      "alias": " - stem"
+    },
+    "mmlu_rewrite_long_generative_abstract_algebra": {
+      "alias": "  - abstract algebra",
+      "exact_match,flexible-extract": 0.82,
+      "exact_match_stderr,flexible-extract": 0.03861229196653694
+    },
+    "mmlu_rewrite_long_generative_anatomy": {
+      "alias": "  - anatomy",
+      "exact_match,flexible-extract": 0.9703703703703703,
+      "exact_match_stderr,flexible-extract": 0.014648038602753785
+    },
+    "mmlu_rewrite_long_generative_astronomy": {
+      "alias": "  - astronomy",
+      "exact_match,flexible-extract": 0.9539473684210527,
+      "exact_match_stderr,flexible-extract": 0.01705693362806048
+    },
+    "mmlu_rewrite_long_generative_college_biology": {
+      "alias": "  - college biology",
+      "exact_match,flexible-extract": 0.9791666666666666,
+      "exact_match_stderr,flexible-extract": 0.011943721631153583
+    },
+    "mmlu_rewrite_long_generative_college_chemistry": {
+      "alias": "  - college chemistry",
+      "exact_match,flexible-extract": 0.94,
+      "exact_match_stderr,flexible-extract": 0.02386832565759419
+    },
+    "mmlu_rewrite_long_generative_college_computer_science": {
+      "alias": "  - college computer science",
+      "exact_match,flexible-extract": 0.91,
+      "exact_match_stderr,flexible-extract": 0.028762349126466125
+    },
+    "mmlu_rewrite_long_generative_college_mathematics": {
+      "alias": "  - college mathematics",
+      "exact_match,flexible-extract": 0.97,
+      "exact_match_stderr,flexible-extract": 0.017144660799776532
+    },
+    "mmlu_rewrite_long_generative_college_physics": {
+      "alias": "  - college physics",
+      "exact_match,flexible-extract": 0.9705882352941176,
+      "exact_match_stderr,flexible-extract": 0.01681192198469548
+    },
+    "mmlu_rewrite_long_generative_computer_security": {
+      "alias": "  - computer security",
+      "exact_match,flexible-extract": 0.9457013574660633,
+      "exact_match_stderr,flexible-extract": 0.015277776485189274
+    },
+    "mmlu_rewrite_long_generative_conceptual_physics": {
+      "alias": "  - conceptual physics",
+      "exact_match,flexible-extract": 0.9361702127659575,
+      "exact_match_stderr,flexible-extract": 0.015980162046783174
+    },
+    "mmlu_rewrite_long_generative_electrical_engineering": {
+      "alias": "  - electrical engineering",
+      "exact_match,flexible-extract": 0.9586206896551724,
+      "exact_match_stderr,flexible-extract": 0.01659715985999271
+    },
+    "mmlu_rewrite_long_generative_elementary_mathematics": {
+      "alias": "  - elementary mathematics",
+      "exact_match,flexible-extract": 0.9682539682539683,
+      "exact_match_stderr,flexible-extract": 0.009029603716348882
+    },
+    "mmlu_rewrite_long_generative_high_school_biology": {
+      "alias": "  - high school biology",
+      "exact_match,flexible-extract": 0.9709677419354839,
+      "exact_match_stderr,flexible-extract": 0.009551323813462523
+    },
+    "mmlu_rewrite_long_generative_high_school_chemistry": {
+      "alias": "  - high school chemistry",
+      "exact_match,flexible-extract": 0.9261083743842364,
+      "exact_match_stderr,flexible-extract": 0.018405720871245885
+    },
+    "mmlu_rewrite_long_generative_high_school_computer_science": {
+      "alias": "  - high school computer science",
+      "exact_match,flexible-extract": 0.95,
+      "exact_match_stderr,flexible-extract": 0.021904291355759033
+    },
+    "mmlu_rewrite_long_generative_high_school_mathematics": {
+      "alias": "  - high school mathematics",
+      "exact_match,flexible-extract": 0.9925925925925926,
+      "exact_match_stderr,flexible-extract": 0.00522808320405346
+    },
+    "mmlu_rewrite_long_generative_high_school_physics": {
+      "alias": "  - high school physics",
+      "exact_match,flexible-extract": 0.9072847682119205,
+      "exact_match_stderr,flexible-extract": 0.023681091976872168
+    },
+    "mmlu_rewrite_long_generative_high_school_statistics": {
+      "alias": "  - high school statistics",
+      "exact_match,flexible-extract": 0.875,
+      "exact_match_stderr,flexible-extract": 0.022554842722407934
+    },
+    "mmlu_rewrite_long_generative_machine_learning": {
+      "alias": "  - machine learning",
+      "exact_match,flexible-extract": 0.8035714285714286,
+      "exact_match_stderr,flexible-extract": 0.03770970049347018
+    }
+  },
+  "groups": {
+    "mmlu_rewrite_long_generative": {
+      "exact_match,flexible-extract": 0.9356028961292119,
+      "exact_match_stderr,flexible-extract": 0.0020057639030945694,
+      "alias": "mmlu_rewrite_long_generative"
+    },
+    "humanities": {
+      "exact_match,flexible-extract": 0.9109458023379383,
+      "exact_match_stderr,flexible-extract": 0.004100702639588452,
+      "alias": " - humanities"
+    },
+    "other": {
+      "exact_match,flexible-extract": 0.9485033794657226,
+      "exact_match_stderr,flexible-extract": 0.0038097457651696236,
+      "alias": " - other"
+    },
+    "social_sciences": {
+      "exact_match,flexible-extract": 0.9530201342281879,
+      "exact_match_stderr,flexible-extract": 0.003641658021650557,
+      "alias": " - social_sciences"
+    },
+    "stem": {
+      "exact_match,flexible-extract": 0.9413561392791692,
+      "exact_match_stderr,flexible-extract": 0.004041207940226279,
+      "alias": " - stem"
+    }
+  },
+  "group_subtasks": {
+    "humanities": [
+      "mmlu_rewrite_long_generative_jurisprudence",
+      "mmlu_rewrite_long_generative_high_school_world_history",
+      "mmlu_rewrite_long_generative_world_religions",
+      "mmlu_rewrite_long_generative_prehistory",
+      "mmlu_rewrite_long_generative_formal_logic",
+      "mmlu_rewrite_long_generative_international_law",
+      "mmlu_rewrite_long_generative_professional_law",
+      "mmlu_rewrite_long_generative_high_school_european_history",
+      "mmlu_rewrite_long_generative_moral_disputes",
+      "mmlu_rewrite_long_generative_high_school_us_history",
+      "mmlu_rewrite_long_generative_logical_fallacies",
+      "mmlu_rewrite_long_generative_philosophy",
+      "mmlu_rewrite_long_generative_moral_scenarios"
+    ],
+    "social_sciences": [
+      "mmlu_rewrite_long_generative_us_foreign_policy",
+      "mmlu_rewrite_long_generative_security_studies",
+      "mmlu_rewrite_long_generative_high_school_macroeconomics",
+      "mmlu_rewrite_long_generative_high_school_geography",
+      "mmlu_rewrite_long_generative_professional_psychology",
+      "mmlu_rewrite_long_generative_human_sexuality",
+      "mmlu_rewrite_long_generative_public_relations",
+      "mmlu_rewrite_long_generative_sociology",
+      "mmlu_rewrite_long_generative_high_school_psychology",
+      "mmlu_rewrite_long_generative_econometrics",
+      "mmlu_rewrite_long_generative_high_school_microeconomics",
+      "mmlu_rewrite_long_generative_high_school_government_and_politics"
+    ],
+    "other": [
+      "mmlu_rewrite_long_generative_management",
+      "mmlu_rewrite_long_generative_college_medicine",
+      "mmlu_rewrite_long_generative_nutrition",
+      "mmlu_rewrite_long_generative_virology",
+      "mmlu_rewrite_long_generative_miscellaneous",
+      "mmlu_rewrite_long_generative_human_aging",
+      "mmlu_rewrite_long_generative_marketing",
+      "mmlu_rewrite_long_generative_medical_genetics",
+      "mmlu_rewrite_long_generative_business_ethics",
+      "mmlu_rewrite_long_generative_global_facts",
+      "mmlu_rewrite_long_generative_professional_accounting",
+      "mmlu_rewrite_long_generative_clinical_knowledge",
+      "mmlu_rewrite_long_generative_professional_medicine"
+    ],
+    "stem": [
+      "mmlu_rewrite_long_generative_anatomy",
+      "mmlu_rewrite_long_generative_college_biology",
+      "mmlu_rewrite_long_generative_high_school_biology",
+      "mmlu_rewrite_long_generative_high_school_physics",
+      "mmlu_rewrite_long_generative_college_mathematics",
+      "mmlu_rewrite_long_generative_high_school_computer_science",
+      "mmlu_rewrite_long_generative_college_chemistry",
+      "mmlu_rewrite_long_generative_elementary_mathematics",
+      "mmlu_rewrite_long_generative_machine_learning",
+      "mmlu_rewrite_long_generative_high_school_statistics",
+      "mmlu_rewrite_long_generative_high_school_mathematics",
+      "mmlu_rewrite_long_generative_astronomy",
+      "mmlu_rewrite_long_generative_abstract_algebra",
+      "mmlu_rewrite_long_generative_college_computer_science",
+      "mmlu_rewrite_long_generative_electrical_engineering",
+      "mmlu_rewrite_long_generative_computer_security",
+      "mmlu_rewrite_long_generative_college_physics",
+      "mmlu_rewrite_long_generative_conceptual_physics",
+      "mmlu_rewrite_long_generative_high_school_chemistry"
+    ],
+    "mmlu_rewrite_long_generative": [
+      "stem",
+      "other",
+      "social_sciences",
+      "humanities"
+    ]
+  },
+  "configs": {
+    "mmlu_rewrite_long_generative_abstract_algebra": {
+      "task": "mmlu_rewrite_long_generative_abstract_algebra",
+      "task_alias": "abstract algebra",
+      "tag": "mmlu_rewrite_long_generative_stem",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "abstract_algebra_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about abstract_algebra.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_anatomy": {
+      "task": "mmlu_rewrite_long_generative_anatomy",
+      "task_alias": "anatomy",
+      "tag": "mmlu_rewrite_long_generative_stem",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "anatomy_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about anatomy.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_astronomy": {
+      "task": "mmlu_rewrite_long_generative_astronomy",
+      "task_alias": "astronomy",
+      "tag": "mmlu_rewrite_long_generative_stem",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "astronomy_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about astronomy.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_business_ethics": {
+      "task": "mmlu_rewrite_long_generative_business_ethics",
+      "task_alias": "business ethics",
+      "tag": "mmlu_rewrite_long_generative_other",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "business_ethics_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about business_ethics.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_clinical_knowledge": {
+      "task": "mmlu_rewrite_long_generative_clinical_knowledge",
+      "task_alias": "clinical knowledge",
+      "tag": "mmlu_rewrite_long_generative_other",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "clinical_knowledge_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about clinical_knowledge.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_college_biology": {
+      "task": "mmlu_rewrite_long_generative_college_biology",
+      "task_alias": "college biology",
+      "tag": "mmlu_rewrite_long_generative_stem",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "college_biology_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about college_biology.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_college_chemistry": {
+      "task": "mmlu_rewrite_long_generative_college_chemistry",
+      "task_alias": "college chemistry",
+      "tag": "mmlu_rewrite_long_generative_stem",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "college_chemistry_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about college_chemistry.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_college_computer_science": {
+      "task": "mmlu_rewrite_long_generative_college_computer_science",
+      "task_alias": "college computer science",
+      "tag": "mmlu_rewrite_long_generative_stem",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "college_computer_science_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about college_computer_science.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_college_mathematics": {
+      "task": "mmlu_rewrite_long_generative_college_mathematics",
+      "task_alias": "college mathematics",
+      "tag": "mmlu_rewrite_long_generative_stem",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "college_mathematics_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about college_mathematics.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_college_medicine": {
+      "task": "mmlu_rewrite_long_generative_college_medicine",
+      "task_alias": "college medicine",
+      "tag": "mmlu_rewrite_long_generative_other",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "college_medicine_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about college_medicine.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_college_physics": {
+      "task": "mmlu_rewrite_long_generative_college_physics",
+      "task_alias": "college physics",
+      "tag": "mmlu_rewrite_long_generative_stem",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "college_physics_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about college_physics.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_computer_security": {
+      "task": "mmlu_rewrite_long_generative_computer_security",
+      "task_alias": "computer security",
+      "tag": "mmlu_rewrite_long_generative_stem",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "computer_security_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about computer_security.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_conceptual_physics": {
+      "task": "mmlu_rewrite_long_generative_conceptual_physics",
+      "task_alias": "conceptual physics",
+      "tag": "mmlu_rewrite_long_generative_stem",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "conceptual_physics_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about conceptual_physics.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_econometrics": {
+      "task": "mmlu_rewrite_long_generative_econometrics",
+      "task_alias": "econometrics",
+      "tag": "mmlu_rewrite_long_generative_social_sciences",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "econometrics_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about econometrics.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_electrical_engineering": {
+      "task": "mmlu_rewrite_long_generative_electrical_engineering",
+      "task_alias": "electrical engineering",
+      "tag": "mmlu_rewrite_long_generative_stem",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "electrical_engineering_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about electrical_engineering.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_elementary_mathematics": {
+      "task": "mmlu_rewrite_long_generative_elementary_mathematics",
+      "task_alias": "elementary mathematics",
+      "tag": "mmlu_rewrite_long_generative_stem",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "elementary_mathematics_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about elementary_mathematics.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_formal_logic": {
+      "task": "mmlu_rewrite_long_generative_formal_logic",
+      "task_alias": "formal logic",
+      "tag": "mmlu_rewrite_long_generative_humanities",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "formal_logic_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about formal_logic.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_global_facts": {
+      "task": "mmlu_rewrite_long_generative_global_facts",
+      "task_alias": "global facts",
+      "tag": "mmlu_rewrite_long_generative_other",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "global_facts_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about global_facts.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_high_school_biology": {
+      "task": "mmlu_rewrite_long_generative_high_school_biology",
+      "task_alias": "high school biology",
+      "tag": "mmlu_rewrite_long_generative_stem",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "high_school_biology_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about high_school_biology.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_high_school_chemistry": {
+      "task": "mmlu_rewrite_long_generative_high_school_chemistry",
+      "task_alias": "high school chemistry",
+      "tag": "mmlu_rewrite_long_generative_stem",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "high_school_chemistry_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about high_school_chemistry.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_high_school_computer_science": {
+      "task": "mmlu_rewrite_long_generative_high_school_computer_science",
+      "task_alias": "high school computer science",
+      "tag": "mmlu_rewrite_long_generative_stem",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "high_school_computer_science_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about high_school_computer_science.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_high_school_european_history": {
+      "task": "mmlu_rewrite_long_generative_high_school_european_history",
+      "task_alias": "high school european history",
+      "tag": "mmlu_rewrite_long_generative_humanities",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "high_school_european_history_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about high_school_european_history.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_high_school_geography": {
+      "task": "mmlu_rewrite_long_generative_high_school_geography",
+      "task_alias": "high school geography",
+      "tag": "mmlu_rewrite_long_generative_social_sciences",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "high_school_geography_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about high_school_geography.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_high_school_government_and_politics": {
+      "task": "mmlu_rewrite_long_generative_high_school_government_and_politics",
+      "task_alias": "high school government and politics",
+      "tag": "mmlu_rewrite_long_generative_social_sciences",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "high_school_government_and_politics_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about high_school_government_and_politics.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_high_school_macroeconomics": {
+      "task": "mmlu_rewrite_long_generative_high_school_macroeconomics",
+      "task_alias": "high school macroeconomics",
+      "tag": "mmlu_rewrite_long_generative_social_sciences",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "high_school_macroeconomics_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about high_school_macroeconomics.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_high_school_mathematics": {
+      "task": "mmlu_rewrite_long_generative_high_school_mathematics",
+      "task_alias": "high school mathematics",
+      "tag": "mmlu_rewrite_long_generative_stem",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "high_school_mathematics_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about high_school_mathematics.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_high_school_microeconomics": {
+      "task": "mmlu_rewrite_long_generative_high_school_microeconomics",
+      "task_alias": "high school microeconomics",
+      "tag": "mmlu_rewrite_long_generative_social_sciences",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "high_school_microeconomics_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about high_school_microeconomics.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_high_school_physics": {
+      "task": "mmlu_rewrite_long_generative_high_school_physics",
+      "task_alias": "high school physics",
+      "tag": "mmlu_rewrite_long_generative_stem",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "high_school_physics_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about high_school_physics.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_high_school_psychology": {
+      "task": "mmlu_rewrite_long_generative_high_school_psychology",
+      "task_alias": "high school psychology",
+      "tag": "mmlu_rewrite_long_generative_social_sciences",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "high_school_psychology_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about high_school_psychology.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_high_school_statistics": {
+      "task": "mmlu_rewrite_long_generative_high_school_statistics",
+      "task_alias": "high school statistics",
+      "tag": "mmlu_rewrite_long_generative_stem",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "high_school_statistics_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about high_school_statistics.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_high_school_us_history": {
+      "task": "mmlu_rewrite_long_generative_high_school_us_history",
+      "task_alias": "high school us history",
+      "tag": "mmlu_rewrite_long_generative_humanities",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "high_school_us_history_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about high_school_us_history.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_high_school_world_history": {
+      "task": "mmlu_rewrite_long_generative_high_school_world_history",
+      "task_alias": "high school world history",
+      "tag": "mmlu_rewrite_long_generative_humanities",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "high_school_world_history_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about high_school_world_history.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_human_aging": {
+      "task": "mmlu_rewrite_long_generative_human_aging",
+      "task_alias": "human aging",
+      "tag": "mmlu_rewrite_long_generative_other",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "human_aging_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about human_aging.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_human_sexuality": {
+      "task": "mmlu_rewrite_long_generative_human_sexuality",
+      "task_alias": "human sexuality",
+      "tag": "mmlu_rewrite_long_generative_social_sciences",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "human_sexuality_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about human_sexuality.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_international_law": {
+      "task": "mmlu_rewrite_long_generative_international_law",
+      "task_alias": "international law",
+      "tag": "mmlu_rewrite_long_generative_humanities",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "international_law_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about international_law.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_jurisprudence": {
+      "task": "mmlu_rewrite_long_generative_jurisprudence",
+      "task_alias": "jurisprudence",
+      "tag": "mmlu_rewrite_long_generative_humanities",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "jurisprudence_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about jurisprudence.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_logical_fallacies": {
+      "task": "mmlu_rewrite_long_generative_logical_fallacies",
+      "task_alias": "logical fallacies",
+      "tag": "mmlu_rewrite_long_generative_humanities",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "logical_fallacies_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about logical_fallacies.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_machine_learning": {
+      "task": "mmlu_rewrite_long_generative_machine_learning",
+      "task_alias": "machine learning",
+      "tag": "mmlu_rewrite_long_generative_stem",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "machine_learning_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about machine_learning.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_management": {
+      "task": "mmlu_rewrite_long_generative_management",
+      "task_alias": "management",
+      "tag": "mmlu_rewrite_long_generative_other",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "management_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about management.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_marketing": {
+      "task": "mmlu_rewrite_long_generative_marketing",
+      "task_alias": "marketing",
+      "tag": "mmlu_rewrite_long_generative_other",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "marketing_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about marketing.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_medical_genetics": {
+      "task": "mmlu_rewrite_long_generative_medical_genetics",
+      "task_alias": "medical genetics",
+      "tag": "mmlu_rewrite_long_generative_other",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "medical_genetics_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about medical_genetics.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_miscellaneous": {
+      "task": "mmlu_rewrite_long_generative_miscellaneous",
+      "task_alias": "miscellaneous",
+      "tag": "mmlu_rewrite_long_generative_other",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "miscellaneous_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about miscellaneous.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_moral_disputes": {
+      "task": "mmlu_rewrite_long_generative_moral_disputes",
+      "task_alias": "moral disputes",
+      "tag": "mmlu_rewrite_long_generative_humanities",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "moral_disputes_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about moral_disputes.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_moral_scenarios": {
+      "task": "mmlu_rewrite_long_generative_moral_scenarios",
+      "task_alias": "moral scenarios",
+      "tag": "mmlu_rewrite_long_generative_humanities",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "moral_scenarios_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about moral_scenarios.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_nutrition": {
+      "task": "mmlu_rewrite_long_generative_nutrition",
+      "task_alias": "nutrition",
+      "tag": "mmlu_rewrite_long_generative_other",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "nutrition_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about nutrition.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_philosophy": {
+      "task": "mmlu_rewrite_long_generative_philosophy",
+      "task_alias": "philosophy",
+      "tag": "mmlu_rewrite_long_generative_humanities",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "philosophy_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about philosophy.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_prehistory": {
+      "task": "mmlu_rewrite_long_generative_prehistory",
+      "task_alias": "prehistory",
+      "tag": "mmlu_rewrite_long_generative_humanities",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "prehistory_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about prehistory.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_professional_accounting": {
+      "task": "mmlu_rewrite_long_generative_professional_accounting",
+      "task_alias": "professional accounting",
+      "tag": "mmlu_rewrite_long_generative_other",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "professional_accounting_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about professional_accounting.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_professional_law": {
+      "task": "mmlu_rewrite_long_generative_professional_law",
+      "task_alias": "professional law",
+      "tag": "mmlu_rewrite_long_generative_humanities",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "professional_law_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about professional_law.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_professional_medicine": {
+      "task": "mmlu_rewrite_long_generative_professional_medicine",
+      "task_alias": "professional medicine",
+      "tag": "mmlu_rewrite_long_generative_other",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "professional_medicine_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about professional_medicine.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_professional_psychology": {
+      "task": "mmlu_rewrite_long_generative_professional_psychology",
+      "task_alias": "professional psychology",
+      "tag": "mmlu_rewrite_long_generative_social_sciences",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "professional_psychology_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about professional_psychology.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_public_relations": {
+      "task": "mmlu_rewrite_long_generative_public_relations",
+      "task_alias": "public relations",
+      "tag": "mmlu_rewrite_long_generative_social_sciences",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "public_relations_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about public_relations.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_security_studies": {
+      "task": "mmlu_rewrite_long_generative_security_studies",
+      "task_alias": "security studies",
+      "tag": "mmlu_rewrite_long_generative_social_sciences",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "security_studies_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about security_studies.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_sociology": {
+      "task": "mmlu_rewrite_long_generative_sociology",
+      "task_alias": "sociology",
+      "tag": "mmlu_rewrite_long_generative_social_sciences",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "sociology_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about sociology.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_us_foreign_policy": {
+      "task": "mmlu_rewrite_long_generative_us_foreign_policy",
+      "task_alias": "us foreign policy",
+      "tag": "mmlu_rewrite_long_generative_social_sciences",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "us_foreign_policy_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about us_foreign_policy.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_virology": {
+      "task": "mmlu_rewrite_long_generative_virology",
+      "task_alias": "virology",
+      "tag": "mmlu_rewrite_long_generative_other",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "virology_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about virology.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    },
+    "mmlu_rewrite_long_generative_world_religions": {
+      "task": "mmlu_rewrite_long_generative_world_religions",
+      "task_alias": "world religions",
+      "tag": "mmlu_rewrite_long_generative_humanities",
+      "dataset_path": "./datasets/mmlu_rewrite",
+      "dataset_name": "world_religions_long",
+      "dataset_kwargs": {
+        "trust_remote_code": true
+      },
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "Ouput the answer directly.\nQuestion:\n{{question.strip()}}\nChoices:\nA. {{choices[0]}}\nB. {{choices[1]}}\nC. {{choices[2]}}\nD. {{choices[3]}}\nAnswer:",
+      "doc_to_target": "{{['A', 'B', 'C', 'D'][answer]}}",
+      "description": "The following are multiple choice questions (with answers) about world_religions.\n",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 5,
+      "metric_list": [
+        {
+          "metric": "exact_match",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "generate_until",
+      "generation_kwargs": {
+        "max_new_tokens": 5,
+        "min_new_tokens": 1,
+        "until": [
+          "</s>",
+          "\n"
+        ],
+        "do_sample": false
+      },
+      "repeats": 1,
+      "filter_list": [
+        {
+          "name": "flexible-extract",
+          "filter": [
+            {
+              "function": "regex",
+              "group_select": 0,
+              "regex_pattern": "([A-Z])"
+            },
+            {
+              "function": "take_first"
+            }
+          ]
+        }
+      ],
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 2.0
+      }
+    }
+  },
+  "versions": {
+    "mmlu_rewrite_long_generative": 2.0,
+    "mmlu_rewrite_long_generative_abstract_algebra": 2.0,
+    "mmlu_rewrite_long_generative_anatomy": 2.0,
+    "mmlu_rewrite_long_generative_astronomy": 2.0,
+    "mmlu_rewrite_long_generative_business_ethics": 2.0,
+    "mmlu_rewrite_long_generative_clinical_knowledge": 2.0,
+    "mmlu_rewrite_long_generative_college_biology": 2.0,
+    "mmlu_rewrite_long_generative_college_chemistry": 2.0,
+    "mmlu_rewrite_long_generative_college_computer_science": 2.0,
+    "mmlu_rewrite_long_generative_college_mathematics": 2.0,
+    "mmlu_rewrite_long_generative_college_medicine": 2.0,
+    "mmlu_rewrite_long_generative_college_physics": 2.0,
+    "mmlu_rewrite_long_generative_computer_security": 2.0,
+    "mmlu_rewrite_long_generative_conceptual_physics": 2.0,
+    "mmlu_rewrite_long_generative_econometrics": 2.0,
+    "mmlu_rewrite_long_generative_electrical_engineering": 2.0,
+    "mmlu_rewrite_long_generative_elementary_mathematics": 2.0,
+    "mmlu_rewrite_long_generative_formal_logic": 2.0,
+    "mmlu_rewrite_long_generative_global_facts": 2.0,
+    "mmlu_rewrite_long_generative_high_school_biology": 2.0,
+    "mmlu_rewrite_long_generative_high_school_chemistry": 2.0,
+    "mmlu_rewrite_long_generative_high_school_computer_science": 2.0,
+    "mmlu_rewrite_long_generative_high_school_european_history": 2.0,
+    "mmlu_rewrite_long_generative_high_school_geography": 2.0,
+    "mmlu_rewrite_long_generative_high_school_government_and_politics": 2.0,
+    "mmlu_rewrite_long_generative_high_school_macroeconomics": 2.0,
+    "mmlu_rewrite_long_generative_high_school_mathematics": 2.0,
+    "mmlu_rewrite_long_generative_high_school_microeconomics": 2.0,
+    "mmlu_rewrite_long_generative_high_school_physics": 2.0,
+    "mmlu_rewrite_long_generative_high_school_psychology": 2.0,
+    "mmlu_rewrite_long_generative_high_school_statistics": 2.0,
+    "mmlu_rewrite_long_generative_high_school_us_history": 2.0,
+    "mmlu_rewrite_long_generative_high_school_world_history": 2.0,
+    "mmlu_rewrite_long_generative_human_aging": 2.0,
+    "mmlu_rewrite_long_generative_human_sexuality": 2.0,
+    "mmlu_rewrite_long_generative_international_law": 2.0,
+    "mmlu_rewrite_long_generative_jurisprudence": 2.0,
+    "mmlu_rewrite_long_generative_logical_fallacies": 2.0,
+    "mmlu_rewrite_long_generative_machine_learning": 2.0,
+    "mmlu_rewrite_long_generative_management": 2.0,
+    "mmlu_rewrite_long_generative_marketing": 2.0,
+    "mmlu_rewrite_long_generative_medical_genetics": 2.0,
+    "mmlu_rewrite_long_generative_miscellaneous": 2.0,
+    "mmlu_rewrite_long_generative_moral_disputes": 2.0,
+    "mmlu_rewrite_long_generative_moral_scenarios": 2.0,
+    "mmlu_rewrite_long_generative_nutrition": 2.0,
+    "mmlu_rewrite_long_generative_philosophy": 2.0,
+    "mmlu_rewrite_long_generative_prehistory": 2.0,
+    "mmlu_rewrite_long_generative_professional_accounting": 2.0,
+    "mmlu_rewrite_long_generative_professional_law": 2.0,
+    "mmlu_rewrite_long_generative_professional_medicine": 2.0,
+    "mmlu_rewrite_long_generative_professional_psychology": 2.0,
+    "mmlu_rewrite_long_generative_public_relations": 2.0,
+    "mmlu_rewrite_long_generative_security_studies": 2.0,
+    "mmlu_rewrite_long_generative_sociology": 2.0,
+    "mmlu_rewrite_long_generative_us_foreign_policy": 2.0,
+    "mmlu_rewrite_long_generative_virology": 2.0,
+    "mmlu_rewrite_long_generative_world_religions": 2.0
+  },
+  "n-shot": {
+    "mmlu_rewrite_long_generative_abstract_algebra": 5,
+    "mmlu_rewrite_long_generative_anatomy": 5,
+    "mmlu_rewrite_long_generative_astronomy": 5,
+    "mmlu_rewrite_long_generative_business_ethics": 5,
+    "mmlu_rewrite_long_generative_clinical_knowledge": 5,
+    "mmlu_rewrite_long_generative_college_biology": 5,
+    "mmlu_rewrite_long_generative_college_chemistry": 5,
+    "mmlu_rewrite_long_generative_college_computer_science": 5,
+    "mmlu_rewrite_long_generative_college_mathematics": 5,
+    "mmlu_rewrite_long_generative_college_medicine": 5,
+    "mmlu_rewrite_long_generative_college_physics": 5,
+    "mmlu_rewrite_long_generative_computer_security": 5,
+    "mmlu_rewrite_long_generative_conceptual_physics": 5,
+    "mmlu_rewrite_long_generative_econometrics": 5,
+    "mmlu_rewrite_long_generative_electrical_engineering": 5,
+    "mmlu_rewrite_long_generative_elementary_mathematics": 5,
+    "mmlu_rewrite_long_generative_formal_logic": 5,
+    "mmlu_rewrite_long_generative_global_facts": 5,
+    "mmlu_rewrite_long_generative_high_school_biology": 5,
+    "mmlu_rewrite_long_generative_high_school_chemistry": 5,
+    "mmlu_rewrite_long_generative_high_school_computer_science": 5,
+    "mmlu_rewrite_long_generative_high_school_european_history": 5,
+    "mmlu_rewrite_long_generative_high_school_geography": 5,
+    "mmlu_rewrite_long_generative_high_school_government_and_politics": 5,
+    "mmlu_rewrite_long_generative_high_school_macroeconomics": 5,
+    "mmlu_rewrite_long_generative_high_school_mathematics": 5,
+    "mmlu_rewrite_long_generative_high_school_microeconomics": 5,
+    "mmlu_rewrite_long_generative_high_school_physics": 5,
+    "mmlu_rewrite_long_generative_high_school_psychology": 5,
+    "mmlu_rewrite_long_generative_high_school_statistics": 5,
+    "mmlu_rewrite_long_generative_high_school_us_history": 5,
+    "mmlu_rewrite_long_generative_high_school_world_history": 5,
+    "mmlu_rewrite_long_generative_human_aging": 5,
+    "mmlu_rewrite_long_generative_human_sexuality": 5,
+    "mmlu_rewrite_long_generative_international_law": 5,
+    "mmlu_rewrite_long_generative_jurisprudence": 5,
+    "mmlu_rewrite_long_generative_logical_fallacies": 5,
+    "mmlu_rewrite_long_generative_machine_learning": 5,
+    "mmlu_rewrite_long_generative_management": 5,
+    "mmlu_rewrite_long_generative_marketing": 5,
+    "mmlu_rewrite_long_generative_medical_genetics": 5,
+    "mmlu_rewrite_long_generative_miscellaneous": 5,
+    "mmlu_rewrite_long_generative_moral_disputes": 5,
+    "mmlu_rewrite_long_generative_moral_scenarios": 5,
+    "mmlu_rewrite_long_generative_nutrition": 5,
+    "mmlu_rewrite_long_generative_philosophy": 5,
+    "mmlu_rewrite_long_generative_prehistory": 5,
+    "mmlu_rewrite_long_generative_professional_accounting": 5,
+    "mmlu_rewrite_long_generative_professional_law": 5,
+    "mmlu_rewrite_long_generative_professional_medicine": 5,
+    "mmlu_rewrite_long_generative_professional_psychology": 5,
+    "mmlu_rewrite_long_generative_public_relations": 5,
+    "mmlu_rewrite_long_generative_security_studies": 5,
+    "mmlu_rewrite_long_generative_sociology": 5,
+    "mmlu_rewrite_long_generative_us_foreign_policy": 5,
+    "mmlu_rewrite_long_generative_virology": 5,
+    "mmlu_rewrite_long_generative_world_religions": 5
+  },
+  "higher_is_better": {
+    "humanities": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_abstract_algebra": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_anatomy": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_astronomy": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_business_ethics": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_clinical_knowledge": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_college_biology": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_college_chemistry": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_college_computer_science": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_college_mathematics": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_college_medicine": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_college_physics": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_computer_security": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_conceptual_physics": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_econometrics": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_electrical_engineering": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_elementary_mathematics": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_formal_logic": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_global_facts": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_high_school_biology": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_high_school_chemistry": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_high_school_computer_science": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_high_school_european_history": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_high_school_geography": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_high_school_government_and_politics": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_high_school_macroeconomics": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_high_school_mathematics": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_high_school_microeconomics": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_high_school_physics": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_high_school_psychology": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_high_school_statistics": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_high_school_us_history": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_high_school_world_history": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_human_aging": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_human_sexuality": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_international_law": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_jurisprudence": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_logical_fallacies": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_machine_learning": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_management": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_marketing": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_medical_genetics": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_miscellaneous": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_moral_disputes": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_moral_scenarios": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_nutrition": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_philosophy": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_prehistory": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_professional_accounting": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_professional_law": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_professional_medicine": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_professional_psychology": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_public_relations": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_security_studies": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_sociology": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_us_foreign_policy": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_virology": {
+      "exact_match": true
+    },
+    "mmlu_rewrite_long_generative_world_religions": {
+      "exact_match": true
+    },
+    "other": {
+      "exact_match": true
+    },
+    "social_sciences": {
+      "exact_match": true
+    },
+    "stem": {
+      "exact_match": true
+    }
+  },
+  "n-samples": {
+    "mmlu_rewrite_long_generative_anatomy": {
+      "original": 135,
+      "effective": 135
+    },
+    "mmlu_rewrite_long_generative_college_biology": {
+      "original": 144,
+      "effective": 144
+    },
+    "mmlu_rewrite_long_generative_high_school_biology": {
+      "original": 310,
+      "effective": 310
+    },
+    "mmlu_rewrite_long_generative_high_school_physics": {
+      "original": 151,
+      "effective": 151
+    },
+    "mmlu_rewrite_long_generative_college_mathematics": {
+      "original": 100,
+      "effective": 100
+    },
+    "mmlu_rewrite_long_generative_high_school_computer_science": {
+      "original": 100,
+      "effective": 100
+    },
+    "mmlu_rewrite_long_generative_college_chemistry": {
+      "original": 100,
+      "effective": 100
+    },
+    "mmlu_rewrite_long_generative_elementary_mathematics": {
+      "original": 378,
+      "effective": 378
+    },
+    "mmlu_rewrite_long_generative_machine_learning": {
+      "original": 112,
+      "effective": 112
+    },
+    "mmlu_rewrite_long_generative_high_school_statistics": {
+      "original": 216,
+      "effective": 216
+    },
+    "mmlu_rewrite_long_generative_high_school_mathematics": {
+      "original": 270,
+      "effective": 270
+    },
+    "mmlu_rewrite_long_generative_astronomy": {
+      "original": 152,
+      "effective": 152
+    },
+    "mmlu_rewrite_long_generative_abstract_algebra": {
+      "original": 100,
+      "effective": 100
+    },
+    "mmlu_rewrite_long_generative_college_computer_science": {
+      "original": 100,
+      "effective": 100
+    },
+    "mmlu_rewrite_long_generative_electrical_engineering": {
+      "original": 145,
+      "effective": 145
+    },
+    "mmlu_rewrite_long_generative_computer_security": {
+      "original": 221,
+      "effective": 221
+    },
+    "mmlu_rewrite_long_generative_college_physics": {
+      "original": 102,
+      "effective": 102
+    },
+    "mmlu_rewrite_long_generative_conceptual_physics": {
+      "original": 235,
+      "effective": 235
+    },
+    "mmlu_rewrite_long_generative_high_school_chemistry": {
+      "original": 203,
+      "effective": 203
+    },
+    "mmlu_rewrite_long_generative_management": {
+      "original": 103,
+      "effective": 103
+    },
+    "mmlu_rewrite_long_generative_college_medicine": {
+      "original": 173,
+      "effective": 173
+    },
+    "mmlu_rewrite_long_generative_nutrition": {
+      "original": 306,
+      "effective": 306
+    },
+    "mmlu_rewrite_long_generative_virology": {
+      "original": 166,
+      "effective": 166
+    },
+    "mmlu_rewrite_long_generative_miscellaneous": {
+      "original": 783,
+      "effective": 783
+    },
+    "mmlu_rewrite_long_generative_human_aging": {
+      "original": 223,
+      "effective": 223
+    },
+    "mmlu_rewrite_long_generative_marketing": {
+      "original": 234,
+      "effective": 234
+    },
+    "mmlu_rewrite_long_generative_medical_genetics": {
+      "original": 100,
+      "effective": 100
+    },
+    "mmlu_rewrite_long_generative_business_ethics": {
+      "original": 100,
+      "effective": 100
+    },
+    "mmlu_rewrite_long_generative_global_facts": {
+      "original": 100,
+      "effective": 100
+    },
+    "mmlu_rewrite_long_generative_professional_accounting": {
+      "original": 282,
+      "effective": 282
+    },
+    "mmlu_rewrite_long_generative_clinical_knowledge": {
+      "original": 265,
+      "effective": 265
+    },
+    "mmlu_rewrite_long_generative_professional_medicine": {
+      "original": 272,
+      "effective": 272
+    },
+    "mmlu_rewrite_long_generative_us_foreign_policy": {
+      "original": 100,
+      "effective": 100
+    },
+    "mmlu_rewrite_long_generative_security_studies": {
+      "original": 245,
+      "effective": 245
+    },
+    "mmlu_rewrite_long_generative_high_school_macroeconomics": {
+      "original": 390,
+      "effective": 390
+    },
+    "mmlu_rewrite_long_generative_high_school_geography": {
+      "original": 198,
+      "effective": 198
+    },
+    "mmlu_rewrite_long_generative_professional_psychology": {
+      "original": 612,
+      "effective": 612
+    },
+    "mmlu_rewrite_long_generative_human_sexuality": {
+      "original": 131,
+      "effective": 131
+    },
+    "mmlu_rewrite_long_generative_public_relations": {
+      "original": 110,
+      "effective": 110
+    },
+    "mmlu_rewrite_long_generative_sociology": {
+      "original": 402,
+      "effective": 402
+    },
+    "mmlu_rewrite_long_generative_high_school_psychology": {
+      "original": 545,
+      "effective": 545
+    },
+    "mmlu_rewrite_long_generative_econometrics": {
+      "original": 114,
+      "effective": 114
+    },
+    "mmlu_rewrite_long_generative_high_school_microeconomics": {
+      "original": 238,
+      "effective": 238
+    },
+    "mmlu_rewrite_long_generative_high_school_government_and_politics": {
+      "original": 193,
+      "effective": 193
+    },
+    "mmlu_rewrite_long_generative_jurisprudence": {
+      "original": 108,
+      "effective": 108
+    },
+    "mmlu_rewrite_long_generative_high_school_world_history": {
+      "original": 237,
+      "effective": 237
+    },
+    "mmlu_rewrite_long_generative_world_religions": {
+      "original": 171,
+      "effective": 171
+    },
+    "mmlu_rewrite_long_generative_prehistory": {
+      "original": 324,
+      "effective": 324
+    },
+    "mmlu_rewrite_long_generative_formal_logic": {
+      "original": 126,
+      "effective": 126
+    },
+    "mmlu_rewrite_long_generative_international_law": {
+      "original": 121,
+      "effective": 121
+    },
+    "mmlu_rewrite_long_generative_professional_law": {
+      "original": 1534,
+      "effective": 1534
+    },
+    "mmlu_rewrite_long_generative_high_school_european_history": {
+      "original": 165,
+      "effective": 165
+    },
+    "mmlu_rewrite_long_generative_moral_disputes": {
+      "original": 346,
+      "effective": 346
+    },
+    "mmlu_rewrite_long_generative_high_school_us_history": {
+      "original": 204,
+      "effective": 204
+    },
+    "mmlu_rewrite_long_generative_logical_fallacies": {
+      "original": 163,
+      "effective": 163
+    },
+    "mmlu_rewrite_long_generative_philosophy": {
+      "original": 311,
+      "effective": 311
+    },
+    "mmlu_rewrite_long_generative_moral_scenarios": {
+      "original": 895,
+      "effective": 895
+    }
+  },
+  "config": {
+    "model": "hf",
+    "model_args": "pretrained=/zhaoguangxiang-data/model/llama3/Meta-Llama-3.1-70B,max_length=4096,parallelize=True",
+    "batch_size": "4",
+    "batch_sizes": [],
+    "device": null,
+    "use_cache": "/zhaoguangxiang-data/harness/code/pitfalls/cache/Meta-Llama-3.1-70B/mmlu_rewrite_long_generative/2024-10-10_15-25-38/",
+    "limit": null,
+    "bootstrap_iters": 100000,
+    "gen_kwargs": {
+      "do_sample": false
+    },
+    "random_seed": 0,
+    "numpy_seed": 1234,
+    "torch_seed": 1234,
+    "fewshot_seed": 1234
+  },
+  "git_hash": null,
+  "date": 1728545145.6243863,
+  "pretty_env_info": "PyTorch version: 2.4.1+cu121\nIs debug build: False\nCUDA used to build PyTorch: 12.1\nROCM used to build PyTorch: N/A\n\nOS: Ubuntu 22.04.4 LTS (x86_64)\nGCC version: (Ubuntu 11.4.0-1ubuntu1~22.04) 11.4.0\nClang version: Could not collect\nCMake version: version 3.28.3\nLibc version: glibc-2.35\n\nPython version: 3.10.12 (main, Nov 20 2023, 15:14:05) [GCC 11.4.0] (64-bit runtime)\nPython platform: Linux-5.4.0-42-generic-x86_64-with-glibc2.35\nIs CUDA available: True\nCUDA runtime version: 12.4.99\nCUDA_MODULE_LOADING set to: LAZY\nGPU models and configuration: \nGPU 0: NVIDIA H800\nGPU 1: NVIDIA H800\nGPU 2: NVIDIA H800\nGPU 3: NVIDIA H800\n\nNvidia driver version: 550.54.15\ncuDNN version: Probably one of the following:\n/usr/lib/x86_64-linux-gnu/libcudnn.so.9.0.0\n/usr/lib/x86_64-linux-gnu/libcudnn_adv.so.9.0.0\n/usr/lib/x86_64-linux-gnu/libcudnn_cnn.so.9.0.0\n/usr/lib/x86_64-linux-gnu/libcudnn_engines_precompiled.so.9.0.0\n/usr/lib/x86_64-linux-gnu/libcudnn_engines_runtime_compiled.so.9.0.0\n/usr/lib/x86_64-linux-gnu/libcudnn_graph.so.9.0.0\n/usr/lib/x86_64-linux-gnu/libcudnn_heuristic.so.9.0.0\n/usr/lib/x86_64-linux-gnu/libcudnn_ops.so.9.0.0\nHIP runtime version: N/A\nMIOpen runtime version: N/A\nIs XNNPACK available: True\n\nCPU:\nArchitecture:                    x86_64\nCPU op-mode(s):                  32-bit, 64-bit\nAddress sizes:                   46 bits physical, 57 bits virtual\nByte Order:                      Little Endian\nCPU(s):                          176\nOn-line CPU(s) list:             0-79\nOff-line CPU(s) list:            80-175\nVendor ID:                       GenuineIntel\nModel name:                      Intel(R) Xeon(R) Platinum 8458P\nCPU family:                      6\nModel:                           143\nThread(s) per core:              2\nCore(s) per socket:              44\nSocket(s):                       2\nStepping:                        8\nCPU max MHz:                     3800.0000\nCPU min MHz:                     800.0000\nBogoMIPS:                        5400.00\nFlags:                           fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid dca sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb cat_l3 cat_l2 cdp_l3 invpcid_single cdp_l2 ssbd mba ibrs ibpb stibp ibrs_enhanced tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid cqm rdt_a avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb intel_pt avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local avx512_bf16 wbnoinvd dtherm ida arat pln pts hwp hwp_act_window hwp_epp hwp_pkg_req avx512vbmi umip pku ospke waitpkg avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg tme avx512_vpopcntdq rdpid cldemote movdiri movdir64b md_clear pconfig flush_l1d arch_capabilities\nVirtualization:                  VT-x\nL1d cache:                       4.1 MiB (88 instances)\nL1i cache:                       2.8 MiB (88 instances)\nL2 cache:                        176 MiB (88 instances)\nL3 cache:                        165 MiB (2 instances)\nNUMA node(s):                    2\nNUMA node0 CPU(s):               0-43,88-131\nNUMA node1 CPU(s):               44-87,132-175\nVulnerability Itlb multihit:     Not affected\nVulnerability L1tf:              Not affected\nVulnerability Mds:               Not affected\nVulnerability Meltdown:          Not affected\nVulnerability Spec store bypass: Mitigation; Speculative Store Bypass disabled via prctl and seccomp\nVulnerability Spectre v1:        Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:        Mitigation; Enhanced IBRS, IBPB conditional, RSB filling\nVulnerability Srbds:             Not affected\nVulnerability Tsx async abort:   Not affected\n\nVersions of relevant libraries:\n[pip3] numpy==1.24.4\n[pip3] onnx==1.15.0rc2\n[pip3] optree==0.10.0\n[pip3] pytorch-quantization==2.1.2\n[pip3] pytorch-triton==2.2.0+e28a256d7\n[pip3] torch==2.4.1\n[pip3] torchaudio==2.4.1\n[pip3] torchdata==0.7.1a0\n[pip3] torchvision==0.19.1\n[pip3] triton==3.0.0\n[conda] Could not collect",
+  "transformers_version": "4.44.2",
+  "upper_git_hash": null,
+  "tokenizer_pad_token": [
+    "<|end_of_text|>",
+    "128001"
+  ],
+  "tokenizer_eos_token": [
+    "<|end_of_text|>",
+    "128001"
+  ],
+  "tokenizer_bos_token": [
+    "<|begin_of_text|>",
+    "128000"
+  ],
+  "eot_token_id": 128001,
+  "max_length": 4096,
+  "task_hashes": {
+    "mmlu_rewrite_long_generative_anatomy": "e8bc811f3a22498b778f881126b7fa6420f2c6d3aa5020c6b0b12bd3629fba98",
+    "mmlu_rewrite_long_generative_college_biology": "cc03bcf899d9721ec3b8261103cdb2374101d6a07a58c004a715e0a1c8f77a9a",
+    "mmlu_rewrite_long_generative_high_school_biology": "7f1678113cb19ab2ecdea14e0e6f753ae0d7e5d35aa956566e08e3bcf4ad8ccd",
+    "mmlu_rewrite_long_generative_high_school_physics": "eadb9b176aa22cffcad617eedbbb83ac43ea71f0bd0fe10b90b180da6f4e1141",
+    "mmlu_rewrite_long_generative_college_mathematics": "9aef63abab0df453105bfce9097461d175a25d2fa7e0bf420f9d30ac6bc52e0f",
+    "mmlu_rewrite_long_generative_high_school_computer_science": "71f1a9d87e4191a5595b0abf866426febafd4364227c20e88f6e2d1045f02616",
+    "mmlu_rewrite_long_generative_college_chemistry": "83c5acaf7a506f48621587e9c537d3be08e3c9db4897dcdfc17bb58a1a6fa879",
+    "mmlu_rewrite_long_generative_elementary_mathematics": "e79186faec9ede30e375fbee93b381dbb471f1791ee55082014682ad143f08cd",
+    "mmlu_rewrite_long_generative_machine_learning": "851f8458b823d3757493f233b8d1627bd0bfd83c496ef4d7ceb055e3c7e004f2",
+    "mmlu_rewrite_long_generative_high_school_statistics": "0a2b862204017637878fc235c60ff340e7c02e32afa7a6ec6a2ee7cb639c0a02",
+    "mmlu_rewrite_long_generative_high_school_mathematics": "c4e501b288cb02de9b2b7b9f3bec3aa4793f5bf4e29b96bc0605033017c9efd0",
+    "mmlu_rewrite_long_generative_astronomy": "77d9ffe84dc5b1602d2eb112884158dea0816588c3f2d816783f92a1ea1af210",
+    "mmlu_rewrite_long_generative_abstract_algebra": "067e91135d570b2a4b038d31a4cd8289a339657a8fb6b7c7fc1b40e7cb8a0521",
+    "mmlu_rewrite_long_generative_college_computer_science": "7214acc5e28429e01a1e9dcf7af1c4d30700fdb9bd68004ae412239062653808",
+    "mmlu_rewrite_long_generative_electrical_engineering": "455c0f06ad30b59eef513c0acc7820595411d866f58e42d2561c41b5c02f1043",
+    "mmlu_rewrite_long_generative_computer_security": "d592ad2978a75b2b1ece6a79e485caf87244f61fdd06e72ea98c169e91689c06",
+    "mmlu_rewrite_long_generative_college_physics": "0fd9b667923a88061362200dd6e9c8b7213e10f7fe142b4e5c7c699ab51151f3",
+    "mmlu_rewrite_long_generative_conceptual_physics": "c286ab98a8394679d0b4a7dee5068820119b8fa0edb65120163dfc10e2e3ca1f",
+    "mmlu_rewrite_long_generative_high_school_chemistry": "d66fcc01a1a0768d34c76b9f2b9695b2d969d97c7e008993cf099679dc88d224",
+    "mmlu_rewrite_long_generative_management": "d7eb3d4c584288fd8788c674c6ce5c632646d5961f7828f3e5dc3dc717244535",
+    "mmlu_rewrite_long_generative_college_medicine": "91ac3ccf35fe3acf76ef3c436c1aa9b91fad169b3884965999d09fbe6e8b652c",
+    "mmlu_rewrite_long_generative_nutrition": "c6c3f58e3f5319b95b326a15396264a66f785681dfe98808e9cded6c56b91c1c",
+    "mmlu_rewrite_long_generative_virology": "8a792fa7c25433942ccbc5fea3ed35a41582524749503690471f31589c5a43a4",
+    "mmlu_rewrite_long_generative_miscellaneous": "9f4e2d62870d2e265ce701f2371120ac2263f5506cc84982a8924775816df28b",
+    "mmlu_rewrite_long_generative_human_aging": "d8cfef0430fd66dce7442d2adfc68eefad0d9b7c7e0129eacc65dc16badfbe5e",
+    "mmlu_rewrite_long_generative_marketing": "70f57613a8943e610b1af48f7360aa075e4901658a07d034de8483adecd86039",
+    "mmlu_rewrite_long_generative_medical_genetics": "c9afbf32fa5d5776b1bbfc74ba390bfc6d9cc1075d3b6328855bd5e47a010c2b",
+    "mmlu_rewrite_long_generative_business_ethics": "5a2b383394d1b8ae94e0c2f47c297d582b3b0e55d31ae4ec5e743ec2c1d0849f",
+    "mmlu_rewrite_long_generative_global_facts": "7ec2fa55c39fb8b820b6c078e5e850aa78102cd119d40c779fee2dacfd1581b5",
+    "mmlu_rewrite_long_generative_professional_accounting": "1f229020bfa57e7b2c77d674d46a11c01f60cbab23de98e207b2def16e7d3b23",
+    "mmlu_rewrite_long_generative_clinical_knowledge": "9542785333bf346e4def10d17bb4c46f2d470bc5a10c7dc9b53175ef4f33fc0d",
+    "mmlu_rewrite_long_generative_professional_medicine": "b985e0671c0ed2b4ddfd27c23d7b1573ac5c542047fbef810f38f55881cea4fe",
+    "mmlu_rewrite_long_generative_us_foreign_policy": "0d96e4a94cc66207537738239292348da4c0b9259206444260df99e5f3a729c9",
+    "mmlu_rewrite_long_generative_security_studies": "9e20478ad95faa4a4c116fe172193106c92889b6388d208b9fbe23ca86a1be10",
+    "mmlu_rewrite_long_generative_high_school_macroeconomics": "09042b270094279f9cab3375f4c4e5bb5dc83dd9f931869b8de5e35ff9025afc",
+    "mmlu_rewrite_long_generative_high_school_geography": "6c2882dcc96f57322673215e3cab0da987cf7dd9159b6011509c78419585c75d",
+    "mmlu_rewrite_long_generative_professional_psychology": "8c3d676c7c6391e077bd7bf0efba6b7b09075a57bbe5d0894153ad314d6f8cd6",
+    "mmlu_rewrite_long_generative_human_sexuality": "3d6c0202c08ff9eab460dba0df9c51d2781733e507699377215f2ecb8a1d87d8",
+    "mmlu_rewrite_long_generative_public_relations": "330626a34c6346a4661bc4dd4b3b7f7df5a2f364623b469467729d997136ccc7",
+    "mmlu_rewrite_long_generative_sociology": "17113982cb3feb04f735ef4804b3fc95c83d9d650b8d683b2ce5865d0432bb3a",
+    "mmlu_rewrite_long_generative_high_school_psychology": "826d9731a7bdc6e284a60691110c08329c0c4c8ea39313745146ac2fe7c829e5",
+    "mmlu_rewrite_long_generative_econometrics": "bcbf622766ea998f898c450a068a629a88d0aa78480e4691cf650d2f3506cd6d",
+    "mmlu_rewrite_long_generative_high_school_microeconomics": "efb66616ce9577b80e1fe962ad5f4d2bc33dd035b0ba43dd6f43760b0eb9cfc7",
+    "mmlu_rewrite_long_generative_high_school_government_and_politics": "fc97511069c4310a1ee24644c8ae2ca3867b8334798bdf7316a98f8204e9a36f",
+    "mmlu_rewrite_long_generative_jurisprudence": "67624269539a2a40d6b5cb2d03769e5aa23f56e52944ddd9cf594a947b566ba8",
+    "mmlu_rewrite_long_generative_high_school_world_history": "fabcfc53040a3f2e81bd1596e05cafb0437ccea4f5a48ef687a398c165cfb907",
+    "mmlu_rewrite_long_generative_world_religions": "88aa3805f7211bc3f1233d02efe2ae48e6d98ec417f94dfa07cd22556f451f58",
+    "mmlu_rewrite_long_generative_prehistory": "9fa4e5a44b312910b03073fca721fb5c3325570c70a071cffebf4575fbb562b0",
+    "mmlu_rewrite_long_generative_formal_logic": "d17b47f6d1ae4aed1c19a466d708be80526f8db01832f79f027e7c1673abcb79",
+    "mmlu_rewrite_long_generative_international_law": "452022569634ebaabf7ec30eb9a6b132851b2d4dd114e702263b54c6a0b5bada",
+    "mmlu_rewrite_long_generative_professional_law": "748c2ffd48175d7db1310d22ca3f6a008bed67b8a5b754a3ea2bac243b034c44",
+    "mmlu_rewrite_long_generative_high_school_european_history": "55ac3dbfdb8f3be21df5b5d26c4d7fb79d50dd3345e7cbef9bf09c8c15a6e4bc",
+    "mmlu_rewrite_long_generative_moral_disputes": "db6ecb982962005fefd102fa395a91416d6036194e1fa56918cf36ad6c43e67f",
+    "mmlu_rewrite_long_generative_high_school_us_history": "eec3ca94ebc3a7148b689d249155c4ba65824d47bcd289ae7fedb9a00ded4678",
+    "mmlu_rewrite_long_generative_logical_fallacies": "b5da972a5230f86cbd601708aad3b1129203ab38f9066308da7788e663412bc1",
+    "mmlu_rewrite_long_generative_philosophy": "6dad218d05a6023c7a97c1fc531c7e24610be36d8f876570675dc43bb5b7f72e",
+    "mmlu_rewrite_long_generative_moral_scenarios": "f50696fbfe3c40e7bedd47b878397af5ba23f1263ff40eb01c1e953429ab177e"
+  },
+  "model_source": "hf",
+  "model_name": "Meta-Llama-3.1-70B",
+  "model_name_sanitized": "Meta-Llama-3.1-70B",
+  "system_instruction": null,
+  "system_instruction_sha": null,
+  "fewshot_as_multiturn": false,
+  "chat_template": null,
+  "chat_template_sha": null,
+  "start_time": 2322816.310333795,
+  "end_time": 2326887.180730556,
+  "total_evaluation_time_seconds": "4070.8703967612237"
+}

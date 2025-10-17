@@ -1,0 +1,6 @@
+"dataset_name": "college_computer_science"
+"description": "The following are questions about college computer science.\n\n"
+"include": "_mmlu_flan_generative4_template_yaml"
+"tag": "mmlu_flan_n_shot_generative4_stem"
+"task": "mmlu_flan_n_shot_generative4_college_computer_science"
+"task_alias": "college computer science"

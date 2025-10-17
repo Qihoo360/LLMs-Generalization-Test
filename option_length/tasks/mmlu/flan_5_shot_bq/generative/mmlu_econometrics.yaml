@@ -1,0 +1,6 @@
+"dataset_name": "econometrics"
+"description": "The following are questions (with answers) about econometrics.\n\n"
+"include": "_mmlu_flan_bq_generative_template_yaml"
+"tag": "mmlu_flan_5_shot_bq_generative_social_sciences"
+"task": "mmlu_flan_5_shot_bq_generative_econometrics"
+"task_alias": "econometrics"

@@ -1,0 +1,6 @@
+"dataset_name": "formal_logic"
+"description": "The following are questions about formal logic.\n\n"
+"include": "_mmlu_flan_generative4_template_yaml"
+"tag": "mmlu_flan_n_shot_generative4_humanities"
+"task": "mmlu_flan_n_shot_generative4_formal_logic"
+"task_alias": "formal logic"

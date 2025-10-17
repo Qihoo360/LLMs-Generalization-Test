@@ -1,0 +1,38 @@
+group: mmlu_generative
+group_alias: mmlu (generative)
+task:
+  - group: stem
+    task:
+      - mmlu_stem_generative
+    aggregate_metric_list:
+      - metric: exact_match
+        weight_by_size: True
+        filter_list: "flexible-extract"
+  - group: other
+    task:
+      - mmlu_other_generative
+    aggregate_metric_list:
+      - metric: exact_match
+        weight_by_size: True
+        filter_list: "flexible-extract"
+  - group: social sciences
+    task:
+      - mmlu_social_sciences_generative
+    aggregate_metric_list:
+      - metric: exact_match
+        weight_by_size: True
+        filter_list: "flexible-extract"
+  - group: humanities
+    task:
+      - mmlu_humanities_generative
+    aggregate_metric_list:
+      - metric: exact_match
+        weight_by_size: True
+        filter_list: "flexible-extract"
+aggregate_metric_list:
+  - aggregation: mean
+    metric: exact_match
+    weight_by_size: True
+    filter_list: "flexible-extract"
+metadata:
+  version: 2.1

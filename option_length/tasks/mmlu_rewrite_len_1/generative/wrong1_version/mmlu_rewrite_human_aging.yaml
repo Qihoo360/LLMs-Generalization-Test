@@ -1,0 +1,6 @@
+include: _mmlu_rewrite_wrong1_template_yaml
+tag: mmlu_rewrite_v1_wrong1_generative_other
+task: mmlu_rewrite_v1_wrong1_generative_human_aging
+task_alias: human aging
+dataset_name: human_aging_wrong1
+description: "The following are multiple choice questions (with answers) about human_aging.\n"

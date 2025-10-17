@@ -1,0 +1,6 @@
+"dataset_name": "prehistory"
+"description": "The following are questions (with answers) about prehistory.\n\n"
+"include": "_mmlu_flan_bq_generative2_template_yaml"
+"tag": "mmlu_flan_5_shot_bq_generative2_humanities"
+"task": "mmlu_flan_5_shot_bq_generative2_prehistory"
+"task_alias": "prehistory"

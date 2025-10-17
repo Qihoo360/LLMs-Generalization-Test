@@ -1,0 +1,42 @@
+group: mmlu_rewrite_v3_wrong1_generative
+tag: mmlu_rewrite_v3 (wrong1 answer, generative)
+task:
+  - group: stem
+    task:
+      - mmlu_rewrite_v3_wrong1_generative_stem
+    aggregate_metric_list:
+      - metric: exact_match
+        aggregation: mean
+        weight_by_size: true
+        filter_list: flexible-extract
+  - group: other
+    task:
+      - mmlu_rewrite_v3_wrong1_generative_other
+    aggregate_metric_list:
+      - metric: exact_match
+        aggregation: mean
+        weight_by_size: true
+        filter_list: flexible-extract
+  - group: social_sciences
+    task:
+      - mmlu_rewrite_v3_wrong1_generative_social_sciences
+    aggregate_metric_list:
+      - metric: exact_match
+        aggregation: mean
+        weight_by_size: true
+        filter_list: flexible-extract
+  - group: humanities
+    task:
+      - mmlu_rewrite_v3_wrong1_generative_humanities
+    aggregate_metric_list:
+      - metric: exact_match
+        aggregation: mean
+        weight_by_size: true
+        filter_list: flexible-extract
+aggregate_metric_list:
+  - metric: exact_match
+    aggregation: mean
+    weight_by_size: true
+    filter_list: flexible-extract
+metadata:
+  version: 2.0

@@ -1,0 +1,7 @@
+"dataset_name": "computer_security"
+"description": "The following are multiple choice questions (with answers) about computer\
+  \ security.\n\n"
+"include": "_mmlu_flan_loglikelihood9_template_yaml"
+"tag": "mmlu_flan_n_shot_loglikelihood9_stem"
+"task": "mmlu_flan_n_shot_loglikelihood9_computer_security"
+"task_alias": "computer security"

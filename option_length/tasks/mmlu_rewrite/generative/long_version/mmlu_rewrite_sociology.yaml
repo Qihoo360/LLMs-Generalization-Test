@@ -1,0 +1,6 @@
+include: _mmlu_rewrite_long_generative_template_yaml
+tag: mmlu_rewrite_long_generative_social_sciences
+task: mmlu_rewrite_long_generative_sociology
+task_alias: sociology
+dataset_name: sociology_long
+description: "The following are multiple choice questions (with answers) about sociology.\n"

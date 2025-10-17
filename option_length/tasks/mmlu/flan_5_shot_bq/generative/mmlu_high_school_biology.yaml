@@ -1,0 +1,7 @@
+"dataset_name": "high_school_biology"
+"description": "The following are questions (with answers) about high school biology.\n\
+  \n"
+"include": "_mmlu_flan_bq_generative_template_yaml"
+"tag": "mmlu_flan_5_shot_bq_generative_stem"
+"task": "mmlu_flan_5_shot_bq_generative_high_school_biology"
+"task_alias": "high school biology"

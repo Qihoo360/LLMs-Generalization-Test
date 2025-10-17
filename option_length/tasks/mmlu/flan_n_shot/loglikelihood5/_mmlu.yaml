@@ -1,0 +1,32 @@
+group: mmlu_flan_n_shot_loglikelihood5
+group_alias: mmlu (flan style, loglikelihood5)
+task:
+  - group: stem
+    task:
+      - mmlu_flan_n_shot_loglikelihood5_stem
+    aggregate_metric_list:
+      - metric: acc
+        weight_by_size: True
+  - group: other
+    task:
+      - mmlu_flan_n_shot_loglikelihood5_other
+    aggregate_metric_list:
+      - metric: acc
+        weight_by_size: True
+  - group: social sciences
+    task:
+      - mmlu_flan_n_shot_loglikelihood5_social_sciences
+    aggregate_metric_list:
+      - metric: acc
+        weight_by_size: True
+  - group: humanities
+    task:
+      - mmlu_flan_n_shot_loglikelihood5_humanities
+    aggregate_metric_list:
+      - metric: acc
+        weight_by_size: True
+aggregate_metric_list:
+  - metric: acc
+    weight_by_size: True
+metadata:
+  version: 1
